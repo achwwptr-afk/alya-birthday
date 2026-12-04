@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#080d25">
+<title>For Alyaa ✦ A Midnight Birthday</title>
+<style>
+:root{--night:#080d25;--navy:#101a3c;--lav:#c9c5ff;--gold:#f6df9b;--white:#f8f7ff}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;color:var(--white);font-family:Georgia,'Times New Roman',serif;background:radial-gradient(ellipse at 50% 0%,#263663 0%,#111a3b 38%,#080d25 78%);overflow-x:hidden}
+#stars{position:fixed;inset:0;pointer-events:none;z-index:0}
+.star{position:absolute;width:2px;height:2px;background:#fff;border-radius:50%;opacity:.65;animation:twinkle 3s infinite ease-in-out}
+.star:nth-child(3n){background:#ffe9ad;animation-duration:4.4s}
+@keyframes twinkle{0%,100%{opacity:.2;transform:scale(.7)}50%{opacity:1;transform:scale(1.5)}}
+main{position:relative;z-index:1;width:min(900px,92%);margin:auto;padding:34px 0 70px}
+section{margin:28px 0;padding:clamp(24px,5vw,48px);border:1px solid #ffffff25;border-radius:24px;background:linear-gradient(145deg,#172448d9,#0d1533e8);box-shadow:0 18px 60px #0005;backdrop-filter:blur(8px)}
+.hero{min-height:82vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;border:0;background:transparent;box-shadow:none}
+.eyebrow{letter-spacing:.28em;text-transform:uppercase;color:var(--gold);font:12px Arial,sans-serif}
+h1{font-size:clamp(3rem,10vw,6.8rem);line-height:.95;margin:22px 0 16px;color:#fff;text-shadow:0 0 30px #b9c6ff75}
+h1 span{display:block;color:var(--gold);font-style:italic}
+.subtitle{font:15px/1.8 Arial,sans-serif;color:#d8def8;max-width:540px}
+.moon{font-size:54px;filter:drop-shadow(0 0 22px #f6df9b88);margin-bottom:14px}
+h2{font-size:clamp(1.6rem,5vw,2.3rem);margin:0 0 18px;color:var(--gold);font-weight:normal}
+p{font-size:17px;line-height:1.9;color:#e4e7f8}
+.small{font:12px Arial,sans-serif;color:#aeb9e3;letter-spacing:.12em;text-transform:uppercase}
+button{border:1px solid #f6df9b88;background:linear-gradient(135deg,#f5dfa5,#c9b7f7);color:#111832;padding:13px 22px;border-radius:999px;font: bold 14px Arial,sans-serif;cursor:pointer;transition:.2s;box-shadow:0 8px 24px #0004}
+button:hover{transform:translateY(-2px);box-shadow:0 12px 30px #0006}
+button:focus-visible{outline:3px solid white;outline-offset:4px}
+.center{text-align:center}
+.letter{font-size:17px;line-height:2;color:#edf0ff}
+.signature{margin-top:28px;text-align:right;color:var(--gold);font-style:italic;font-size:22px}
+.quote{min-height:105px;display:grid;place-items:center;text-align:center;padding:18px 8px;font-size:clamp(19px,4vw,25px);line-height:1.6;color:#fff;font-style:italic}
+.candle-wrap{display:flex;flex-direction:column;align-items:center;gap:16px;padding:12px 0}
+.cake{font-size:62px;position:relative;filter:drop-shadow(0 0 16px #f6df9b44)}
+.flame{position:absolute;left:50%;top:-23px;transform:translateX(-50%);width:14px;height:24px;border-radius:60% 40% 60% 40%;background:linear-gradient(#fff8b8,#ff9b42);box-shadow:0 0 18px 7px #ffb84d99;animation:flicker .7s infinite alternate}
+@keyframes flicker{to{transform:translateX(-50%) rotate(7deg) scale(.88)}}
+.flame.out{display:none}
+#blowMessage{min-height:28px;color:var(--gold);font:14px Arial,sans-serif;text-align:center}
+.certificate{background:linear-gradient(135deg,#18264c,#111a39);border:2px solid #e9d28e;padding:clamp(22px,5vw,44px);text-align:center;position:relative}
+.certificate:before{content:"✦  ✧  ✦";display:block;color:var(--gold);letter-spacing:1em;margin-bottom:18px}
+.cert-title{font:12px Arial,sans-serif;letter-spacing:.3em;color:#e9d28e;text-transform:uppercase}
+.award{font-size:clamp(2rem,7vw,3.7rem);color:#fff;margin:18px 0;font-style:italic}
+.recipient{font-size:clamp(1.8rem,6vw,3rem);color:var(--gold);margin:10px 0}
+.cert-copy{font:14px/1.8 Arial,sans-serif;color:#d8def8}
+.seal{margin:24px auto 0;border:1px solid #e9d28e;border-radius:50%;width:78px;height:78px;display:grid;place-items:center;color:var(--gold);font-size:30px}
+footer{text-align:center;color:#9ca9d4;font:12px Arial,sans-serif;letter-spacing:.12em;padding:20px}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;scroll-behavior:auto!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div id="stars" aria-hidden="true"></div>
+<main>
+  <section class="hero">
+    <div class="moon">☾</div>
+    <div class="eyebrow">A little note beneath the stars</div>
+    <h1>Happy Birthday,<span>Alyaa ✦</span></h1>
+    <p class="subtitle">Untuk Alya Mustafina — seseorang yang selalu berusaha jadi cahaya, bahkan di hari-hari yang terasa melelahkan.</p>
+    <p style="color:var(--gold);font-size:25px">✧ 04 December ✧</p>
+    <button onclick="document.getElementById('letter').scrollIntoView({behavior:'smooth'})">Open your little surprise ↓</button>
+  </section>
+
+  <section id="letter">
+    <div class="small">A letter, just for you</div>
+    <h2>Dear Alyaa,</h2>
+    <div class="letter">
+      <p>Selamat ulang tahun, Alyaaa! 🤍</p>
+      <p>Terima kasih sudah menjadi ketua kelas yang enerjik, pintar, rajin, dan selalu berusaha adil untuk semua orang. Aku tahu jadi ketua kelas itu nggak selalu mudah. Ada kalanya teman-teman susah diatur, keadaan jadi melelahkan, dan mungkin kamu merasa harus menghadapi semuanya sendiri.</p>
+      <p>Tapi, Alya, kamu nggak harus selalu kuat setiap saat. Kalau capek, istirahatlah. Kalau sedih, nggak apa-apa untuk menangis. Itu bukan berarti kamu gagal jadi pemimpin. Justru, itu menunjukkan kalau kamu peduli dan sudah berusaha dengan sepenuh hati.</p>
+      <p>Semoga di usia barumu, ada lebih banyak hal baik yang datang. Semoga kamu selalu dikelilingi orang-orang yang menghargai usahamu, diberi hati yang tenang, dan tetap punya semangat untuk mengejar semua impianmu.</p>
+      <p>Jangan lupa, seorang pemimpin juga manusia yang boleh lelah. Kamu sudah melakukan banyak hal, dan itu layak diapresiasi. Keep shining, Alyaa. The stars are proud of you. ✨</p>
+    </div>
+    <div class="signature">With love,<br>—manda-</div>
+  </section>
+
+  <section class="center">
+    <div class="small">A pocket full of courage</div>
+    <h2>For the days you need a little boost ✧</h2>
+    <div class="quote" id="motivation" aria-live="polite">“Kamu tidak harus sempurna untuk menjadi pemimpin yang hebat.”</div>
+    <button id="motivateBtn">Give me motivation ✦</button>
+  </section>
+
+  <section class="center">
+    <div class="small">Make a wish, Alyaa</div>
+    <h2>One little birthday candle</h2>
+    <p>Pejamkan mata sebentar, buat satu harapan terbaikmu, lalu tiup lilinnya. 🕯️</p>
+    <div class="candle-wrap">
+      <div class="cake" aria-label="Kue ulang tahun dengan satu lilin">🎂<span class="flame" id="flame"></span></div>
+      <button id="blowBtn">Blow the candle ✨</button>
+      <div id="blowMessage" aria-live="polite">Your wish is safe among the stars.</div>
+    </div>
+  </section>
+
+  <section class="certificate">
+    <div class="cert-title">A special recognition</div>
+    <div class="award">The Best Leader<br>of This Year</div>
+    <div class="small">Proudly awarded to</div>
+    <div class="recipient">Alyaa Mustafina</div>
+    <p class="cert-copy">For your energy, kindness, fairness, dedication, and every effort you give to your class.<br>Thank you for leading with heart. You are appreciated more than you know.</p>
+    <div class="seal">✦</div>
+    <p class="cert-copy" style="margin-bottom:0">With appreciation &amp; admiration<br><strong style="color:var(--gold)">—manda-</strong></p>
+  </section>
+  <footer>MADE WITH LOVE, UNDER THE MIDNIGHT SKY ✧</footer>
+</main>
+<script>
+const starField=document.getElementById('stars');
+for(let i=0;i<115;i++){
+  const s=document.createElement('i');s.className='star';
+  s.style.left=Math.random()*100+'%';s.style.top=Math.random()*100+'%';
+  s.style.animationDelay=(Math.random()*4)+'s';
+  s.style.opacity=(.25+Math.random()*.7).toFixed(2);
+  const size=1+Math.random()*2.2;s.style.width=size+'px';s.style.height=size+'px';
+  starField.appendChild(s);
+}
+const thoughts=[
+'“Kamu tidak harus sempurna untuk menjadi pemimpin yang hebat.”',
+'“Istirahat bukan menyerah. Kamu juga berhak mengambil jeda.”',
+'“Usahamu tetap berarti, bahkan ketika tidak semua orang melihatnya.”',
+'“Jadilah pemimpin yang punya hati, bukan seseorang yang harus selalu punya jawaban.”',
+'“Satu hari yang berat tidak menghapus semua hal baik yang sudah kamu lakukan.”',
+'“Kamu boleh meminta bantuan. Memimpin bukan berarti melakukan semuanya sendirian.”',
+'“Tetaplah bersinar dengan caramu sendiri. Tidak perlu menjadi seperti siapa pun.”',
+'“Akan selalu ada hari yang lebih baik setelah hari yang melelahkan.”',
+'“Kebaikan dan keadilanmu adalah hal yang patut dibanggakan.”',
+'“You are doing better than you think, Alyaa. Keep going!”'
+];
+let last=-1;
+document.getElementById('motivateBtn').addEventListener('click',()=>{
+  let n;do{n=Math.floor(Math.random()*thoughts.length)}while(n===last);
+  last=n;const box=document.getElementById('motivation');
+  box.style.opacity=0;setTimeout(()=>{box.textContent=thoughts[n];box.style.opacity=1},180);
+});
+document.getElementById('motivation').style.transition='opacity .18s';
+let blown=false;
+document.getElementById('blowBtn').addEventListener('click',()=>{
+  const flame=document.getElementById('flame');
+  const msg=document.getElementById('blowMessage');
+  const btn=document.getElementById('blowBtn');
+  if(!blown){flame.classList.add('out');msg.textContent='Yay! May your wishes find their way to you. ✨';btn.textContent='Light it again';blown=true;}
+  else{flame.classList.remove('out');msg.textContent='Make another wish, Alyaa!';btn.textContent='Blow the candle ✨';blown=false;}
+});
+</script>
+</body>
+</html>
